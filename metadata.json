@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Compressor",
+  "description": "An intelligent video compression tool that allows users to upload a video, get AI-powered suggestions for optimal settings (size, quality, duration), and compress the video directly in the browser.",
+  "requestFramePermissions": []
+}
